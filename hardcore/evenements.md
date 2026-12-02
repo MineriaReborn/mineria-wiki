@@ -5,7 +5,7 @@
 ## ⚡ En bref
 
 - Tous les horaires sont en **heure de Paris**.
-- `/programme` affiche les événements en cours et à venir.
+- `/programme` ouvre le programme : événements en cours, à venir, terminés ou annulés.
 - La **Purge** double les points de combat. Les autres événements donnent des points à part.
 - Les **coffres au trésor** ne donnent pas de points, seulement du butin.
 
@@ -107,6 +107,6 @@ Dimanche à **22 h**, les territoires perdent leur protection jusqu'à la fin. �
 
 | Commande | Effet | Accès |
 | --- | --- | --- |
-| `/programme` (aussi `/events`) | Événements en cours et à venir | Tous |
+| `/programme` (aussi `/events`) | Ouvre le programme : événements en cours et à venir | Tous |
 | `/warp` (aussi `/teamfight`, `/tf`) | Rejoint l'arène pendant le TeamFight | Tous |
 | `/meteorite` | Classement des mineurs de la météorite | Tous |

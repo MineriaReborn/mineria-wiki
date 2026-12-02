@@ -105,7 +105,7 @@ Dans une zone protégée, un multi-outil ne casse qu'un bloc à la fois.
 
 ### Anneaux
 
-Tout le monde a **1 emplacement d'anneau**. Les anneaux se trouvent dans les coffres au trésor.
+Tout le monde a **1 emplacement d'anneau**. Les deux autres cases restent verrouillées pendant toute la Cup. Les anneaux se trouvent dans les coffres au trésor.
 
 | Anneau | Effet |
 | --- | --- |

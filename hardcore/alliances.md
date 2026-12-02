@@ -38,7 +38,7 @@ S'il quitte l'alliance ou reste absent plus de 24 h, le membre le plus ancien de
 ## Entre membres
 
 - Aucun dégât entre membres : coups, flèches, potions, feu.
-- `/f chat` bascule entre le chat d'alliance et le chat général.
+- Le chat d'alliance est l'onglet **Allié** du chat : il apparaît dès que tu as une alliance (voir [Chat](../general/chat.md)).
 - La [boussole](traque.md) ne pointe jamais un coéquipier.
 
 ## Le home d'alliance
@@ -109,6 +109,5 @@ Dimanche à **22 h**, plus aucun territoire n'est protégé, quel que soit le po
 | `/f claim` | Revendique le chunk où tu es | Chef, ou joueur seul |
 | `/f unclaim` | Retire le chunk où tu es, après confirmation | Chef, ou joueur seul |
 | `/f map` | Affiche ou masque la carte des territoires | Tous |
-| `/f chat` | Bascule entre chat d'alliance et chat général | Membre |
 | `/f info [alliance]` | Membres, power, territoires et points | Tous |
 | `/f list` | Liste les alliances | Tous |

@@ -25,7 +25,7 @@ Fais un clic droit avec la boussole : elle pointe l'**ennemi le plus proche** et
 
 ### Les phases
 
-Le début et la fin de chaque phase sont annoncés dans le chat et à l'écran.
+Le début et la fin de chaque phase sont annoncés dans le chat et à l'écran. La phase en cours et son temps restant sont affichés en haut du panneau **Hardcore**.
 
 | Phase | Durée | Effet |
 | --- | --- | --- |

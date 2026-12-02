@@ -23,6 +23,8 @@
 
 Les onglets Faction, Allié et Trêve apparaissent seulement quand la relation est **mutuelle**. Les commandes de chat de faction (`/ff`, `/fa`, `/ft`, `/fp`) restent utilisables.
 
+Sur la [Mineria Cup](../hardcore/index.md), seul l'onglet **Allié** s'ajoute au Général : c'est le chat de ton alliance, il apparaît dès que tu en as une. Les commandes `/ff`, `/fa`, `/ft` et `/fp` n'y existent pas.
+
 Les canaux sont strictement séparés : un message de faction n'apparaît jamais dans le Général. Une pastille indique les messages non lus (jusqu'à « 99+ »). Les messages répétés sont regroupés avec un compteur `(xN)`.
 
 {% hint style="info" %}

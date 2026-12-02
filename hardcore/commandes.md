@@ -22,7 +22,7 @@
 | `/survie` | Temps avant ton prochain point de survie | Tous |
 | `/playtime` | Ton temps de jeu | Tous |
 | `/wanted` | Joueurs qui ont une prime et temps restant | Tous |
-| `/programme` | Événements en cours et à venir | Tous |
+| `/programme` | Ouvre le programme : événements en cours et à venir | Tous |
 | `/meteorite` | Classement des mineurs de la météorite | Tous |
 | `/warp` | Rejoint l'arène pendant le TeamFight. Ne sert à rien d'autre. | Tous |
 | `/resetstats` | Utilise un Reset Stats | Joueur qui en possède un |
