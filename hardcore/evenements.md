@@ -83,7 +83,7 @@ Un coffre apparaît **toutes les heures**, du vendredi 19 h au dimanche 23 h. Se
 - Une fois ouvert par un joueur, il disparaît 30 minutes plus tard.
 - Il est incassable et on ne peut pas construire autour.
 
-S'il y a moins de 10 joueurs connectés, seuls les coffres de 19 h, 21 h et 23 h apparaissent, plus ceux de 14 h et 16 h le samedi et le dimanche.
+S'il y a moins de 10 joueurs connectés, seuls les coffres de 19 h, 21 h et 23 h apparaissent, plus ceux de 14 h et 16 h le samedi et le dimanche. Les autres sont marqués **Annulé** dans le programme.
 
 | Butin | Présence |
 | --- | --- |
