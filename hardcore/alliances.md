@@ -1,0 +1,114 @@
+# 🏰 Alliances et territoires
+
+> Une alliance, c'est jusqu'à 8 joueurs, 2 chunks protégés et un power à surveiller.
+
+## ⚡ En bref
+
+- **Une seule alliance par joueur** pendant toute la Cup. Si tu la quittes, tu finis seul.
+- Une alliance possède **2 chunks** collés. Un joueur seul en possède **1**.
+- Chaque mort retire **1 power**. À **0**, le territoire n'est plus protégé.
+- Dimanche à 22 h, **toutes les protections tombent**.
+
+***
+
+## Créer et rejoindre
+
+| Règle | Détail |
+| --- | --- |
+| Taille | 8 membres maximum |
+| Nom | 3 à 16 lettres sans accent ou chiffres, définitif |
+| Invitation | Envoyée par le chef, valable 2 minutes |
+| Invitation refusée | En combat, ou pendant une capture du drapeau, une météorite ou un TeamFight |
+| Dissolution | Impossible |
+
+Avant d'inviter du monde, regarde le [coefficient de taille](points.md) : à partir du 6e membre, le score de l'alliance est réduit.
+
+## Le chef
+
+Le chef invite, exclut, pose les territoires et le home. Il peut passer son rôle avec `/f leader <joueur>`.
+
+S'il quitte l'alliance ou reste absent plus de 24 h, le membre le plus ancien devient chef.
+
+## Quitter ou être exclu
+
+- `/f leave` demande une confirmation : le départ est définitif. Tu ne peux plus rejoindre ni créer d'alliance.
+- L'alliance garde les points que tu lui as apportés, en bien comme en mal.
+- Le coefficient de taille ne remonte pas après un départ ou une exclusion.
+
+## Entre membres
+
+- Aucun dégât entre membres : coups, flèches, potions, feu.
+- `/f chat` bascule entre le chat d'alliance et le chat général.
+- La [boussole](traque.md) ne pointe jamais un coéquipier.
+
+## Le home d'alliance
+
+Le chef le pose avec `/f sethome`, dans le territoire de l'alliance. `/f home` t'y ramène après **10 secondes sans bouger**. Impossible en combat. La téléportation est annulée si tu bouges ou si tu prends des dégâts.
+
+C'est le seul moyen de rentrer à la base : il n'y a ni `/home`, ni `/spawn`, ni `/back`, et les lits ne fixent pas ta réapparition.
+
+***
+
+## Poser un territoire
+
+Place-toi dans le chunk voulu et tape `/f claim`. `/f map` affiche la carte des territoires autour de toi.
+
+| Règle | Détail |
+| --- | --- |
+| Nombre | 2 chunks par alliance, qui se touchent. 1 chunk pour un joueur seul. |
+| Monde | Monde normal uniquement, pas le Nether |
+| Distance du spawn | Au moins 200 blocs |
+| Distance d'un autre territoire | Au moins 100 blocs |
+| Refusé si | Tu es en combat, un joueur d'une autre alliance est à moins de 50 blocs, ou un événement se déroule à moins de 100 blocs |
+| Déplacer | `/f unclaim` retire le chunk où tu te trouves. Tu ne peux en reposer un qu'après 24 h. |
+
+## Ce que protège un territoire
+
+Un ennemi ne peut rien y casser, rien y poser et rien y ouvrir : coffres, fours, portes, leviers, enclumes. Les explosions n'y détruisent rien. L'eau, la lave et les pistons ne franchissent pas la limite.
+
+Deux joueurs ne peuvent pas entrer dans un territoire protégé, même le leur : le **porteur du drapeau** et un joueur qui a une **prime** sur la tête.
+
+{% hint style="warning" %}
+Un territoire ne protège pas des coups : le PvP y reste actif.
+{% endhint %}
+
+## Power et raids
+
+| Règle | Valeur |
+| --- | --- |
+| Power maximum | Nombre de membres + 1 |
+| Mort d'un membre | −1 |
+| 15 minutes sans mort | +1 |
+
+À **0 de power**, l'alliance est annoncée **raidable** à tout le serveur. Son territoire n'est plus protégé : n'importe qui peut casser, poser et ouvrir les coffres. La protection revient dès que le power repasse à 1.
+
+Une mort pendant la [protection de réapparition](combat.md) ne retire pas de power.
+
+Le chunk reste à l'alliance : on ne peut pas le lui prendre, seulement le piller.
+
+## La fin de carte
+
+Dimanche à **22 h**, plus aucun territoire n'est protégé, quel que soit le power. Tout peut être cassé, posé et ouvert jusqu'à la fin de la Cup, à minuit.
+
+***
+
+## ⌨️ Commandes
+
+`/alliance` fonctionne à la place de `/f`.
+
+| Commande | Effet | Accès |
+| --- | --- | --- |
+| `/f create <nom>` | Crée ton alliance | Joueur sans alliance |
+| `/f invite <joueur>` | Invite un joueur | Chef |
+| `/f join <alliance>` | Accepte une invitation | Joueur invité |
+| `/f leave` | Quitte l'alliance, après confirmation | Membre |
+| `/f kick <joueur>` | Exclut un membre | Chef |
+| `/f leader <joueur>` | Donne le rôle de chef | Chef |
+| `/f sethome` | Pose le home dans le territoire | Chef |
+| `/f home` | Te téléporte au home | Membre |
+| `/f claim` | Revendique le chunk où tu es | Chef, ou joueur seul |
+| `/f unclaim` | Retire le chunk où tu es, après confirmation | Chef, ou joueur seul |
+| `/f map` | Affiche ou masque la carte des territoires | Tous |
+| `/f chat` | Bascule entre chat d'alliance et chat général | Membre |
+| `/f info [alliance]` | Membres, power, territoires et points | Tous |
+| `/f list` | Liste les alliances | Tous |

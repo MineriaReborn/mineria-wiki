@@ -1,98 +1,52 @@
-# 💀 Mode Hardcore
+# 💀 Hardcore : Mineria Cup
 
-> Ici, une mort te coûte cher : tu es banni quelques heures, mais chaque kill te rapporte des points. Cette page t'explique comment survivre, traquer et grimper au classement.
+> Trois jours, des alliances, un classement en direct. Chaque mort te bannit quelques minutes et coûte des points.
 
 ## ⚡ En bref
 
-- Le monde fait **5000 × 5000 blocs** (le Nether **1000 × 1000**). Impossible d'aller au-delà de la bordure.
-- À ta **première connexion** et après **chaque mort**, tu es téléporté au hasard dans le monde, avec **5 steaks cuits** et une **Boussole traqueuse**.
-- Si tu **meurs**, tu es **banni temporairement** (12 h par défaut) et tu perds ton inventaire.
-- Tuer un joueur te donne **+1 kill**, **Vitesse III pendant 1 minute**, sa **tête**, et une chance de gagner une **Émeraude magique**.
-- Chaque kill place une **prime d'une heure** sur ta tête.
-- Ton score dépend de tes kills, de tes morts et de ton temps de jeu : il alimente le **Top 10**.
+- La Cup se joue du **vendredi 11 décembre 2026 à 18 h** au **dimanche 13 décembre à minuit** (heure de Paris). Le serveur reste ouvert jour et nuit.
+- Tu joues en **alliance** (8 joueurs maximum) ou seul.
+- Un kill rapporte **10 points**, une mort en coûte **10**.
+- Mourir te **bannit 15 à 30 minutes** selon ton grade.
+- L'alliance qui a le plus de points gagne. Les trois premières se partagent **500 €**.
+- Le classement est en direct : `/classement` en jeu et [mineria.fr/cup](https://mineria.fr/cup).
 
-## 🗺️ Le monde
+***
 
-| Zone | Taille | Particularités |
-|---|---|---|
-| Overworld | 5000 × 5000 | Bordure infranchissable |
-| Nether | 1000 × 1000 | Accessible avec un Ticket du Nether |
-| WarZone (spawn) | environ 100 × 100 autour du centre | Zone protégée |
+## Le déroulement
 
-Quand tu touches la bordure, tu reçois : *« Tu ne peux pas aller au-delà des limites de la map ! »* et tu es repoussé.
+| Moment | Ce qui se passe |
+| --- | --- |
+| Vendredi 18 h | Ouverture. Le PvP est actif tout de suite. |
+| Chaque soir | Capture du drapeau, Purge, météorite et TeamFight. |
+| Samedi et dimanche après-midi | Une météorite et une capture du drapeau en plus. |
+| Dimanche 22 h | Fin de carte : plus aucun territoire n'est protégé. |
+| Dimanche minuit | Le classement est figé et le serveur ferme. |
 
-### 🛡️ La WarZone
+Les horaires précis sont dans [Événements](evenements.md).
 
-C'est la zone centrale du monde. Quand tu y entres, tu vois *« Vous êtes entré dans la WarZone. »*, et en sortant *« Vous êtes entré dans la Wilderness. »*.
+## Tes premières minutes
 
-Dans la WarZone :
+1. Tu apparais à un endroit au hasard, avec une **boussole** et **5 steaks**. Pendant 10 minutes, une mort ne te coûte rien.
+2. Crée ton alliance avec `/f create <nom>` ou rejoins-en une avec `/f join <alliance>`. Tu n'auras qu'**une seule alliance** pendant toute la Cup.
+3. Équipe-toi. Les minerais sortent déjà cuits et en double : compte environ une heure pour un équipement complet.
+4. Pose le territoire de ton alliance avec `/f claim`.
+5. Bats-toi et joue les événements : c'est là que se gagnent les points.
 
-- tu ne peux **ni casser ni poser de blocs** ;
-- les **explosions** ne détruisent rien ;
-- l'**eau**, la **lave**, les **pistons** et les **seaux** n'altèrent pas le terrain ;
-- les **cadres**, **peintures**, **chariots** et **bateaux** sont protégés ;
-- la terre labourée ne se piétine pas ;
-- tu ne subis **aucun dégât de chute**.
+## Ce que tu vois à l'écran
 
-{% hint style="warning" %}
-Les **perles de l'Ender** sont interdites dans la WarZone : *« Les perles de l'Ender sont interdites dans cette zone. »* La perle te est rendue.
-{% endhint %}
+- Le panneau **Hardcore** : tes points, tes kills, tes morts, le power et les territoires de ton alliance, et les meilleures alliances.
+- Devant chaque pseudo dans le chat : ses points. Passe la souris dessus pour voir ses kills, ses morts et son alliance.
+- La touche Tab : tous les joueurs connectés, avec leur alliance.
 
-## 🎲 Apparition aléatoire
+## Les pages
 
-Tu n'apparais jamais au même endroit. Le jeu te place sur un sol sûr de la surface, en dehors de la WarZone et loin des océans et des rivières.
-
-Tu reçois à chaque apparition :
-
-- 5 steaks cuits ;
-- une **Boussole traqueuse** (voir [La traque](traque.md)).
-
-## 🔥 Le Nether
-
-Les portails classiques sont **désactivés**. Pour aller dans le Nether, il te faut un **Ticket du Nether**.
-
-### Recette
-
-Entoure **1 perle de l'Ender** de **8 obsidiennes** : tu obtiens **2 tickets**.
-
-![Recette Ticket du Nether](assets/nether_ticket_recipe.png)
-
-### Traversée
-
-1. Fais un **clic droit** avec le ticket.
-2. Un **compte à rebours de 5 secondes** démarre. Tu dois rester **immobile** et tu ressens de la nausée.
-3. Tu arrives à un **endroit aléatoire** de l'autre monde. Un message annonce à tout le monde : *« <joueur> vient d'entrer dans le Nether. »* (ou *« vient de quitter le Nether. »*).
-
-{% hint style="info" %}
-Le ticket n'est consommé que si la traversée réussit. Si elle est annulée, il t'est rendu.
-{% endhint %}
-
-La traversée est **annulée** si tu bouges (*« Traversée annulée ! Vous avez bougé. »*) ou si tu es en combat (*« Traversée annulée ! Vous êtes en combat. »*).
-
-Elle est **refusée** :
-
-- en combat : *« Impossible de traverser en combat. »* ;
-- depuis l'Overworld pendant que la boussole traque : *« Impossible de traverser pendant la track. »* (tu peux en revanche sortir du Nether).
-
-### 🍄 Verrue du Nether
-
-Toutes les 20 minutes, chaque joueur présent dans le Nether reçoit **1 verrue du Nether** : *« Vous venez de recevoir x1 verrue du Nether. (Prochaine dans 20 minutes) »*.
-
-## 📚 Pour aller plus loin
-
-- [⚔️ Combat, mort et primes](combat.md) : bannissement, cooldowns, équipement, primes
-- [🧭 La traque](traque.md) : boussole, Émeraude magique, classement
-- [📦 Coffres à loot](loot.md) : butin et annonces
-
-Pour les commandes et règles communes à tous les modes (maisons, chat, combat-log…), consulte [les commandes](../general/commandes.md) et [le règlement](../general/regles.md).
-
-## ⌨️ Commandes
-
-| Commande | Effet | Qui peut l'utiliser |
-|---|---|---|
-| `/prime` | Liste les joueurs recherchés | Tous |
-| `/classement` | Affiche le Top 10 | Tous |
-| `/stats [joueur]` | Affiche les statistiques | Tous |
-| `/playtime` | Affiche ton temps de jeu | Tous |
-
-Le détail de chaque commande se trouve sur les pages ci-dessus.
+| Page | Ce que tu y trouves |
+| --- | --- |
+| [Points et classement](points.md) | Le barème, la Purge, le coefficient de taille, le départage |
+| [Alliances et territoires](alliances.md) | Créer, inviter, claim, power et raids |
+| [Mort et combat](combat.md) | Ban, Vies, protection, combat tag, perles, potions |
+| [Boussole et primes](traque.md) | Boussole, émeraude magique, primes |
+| [Événements](evenements.md) | Programme, Purge, drapeau, météorite, TeamFight, coffres |
+| [Carte, Nether et équipement](monde.md) | Bordure, spawn, Nether, minage accéléré, équipement |
+| [Commandes](commandes.md) | Ce qui est autorisé, bloqué en combat ou supprimé |

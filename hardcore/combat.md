@@ -1,89 +1,117 @@
-# ⚔️ Combat, mort et primes
+# ⚔️ Mort et combat
 
-> Tout ce qu'il faut savoir sur la mort, les kills, les primes et l'équipement en Hardcore.
+> Mourir te sort du jeu quelques minutes et coûte des points. Voici ce qui se passe, et les règles du combat.
 
 ## ⚡ En bref
 
-- Mourir = **bannissement temporaire** (12 h par défaut) et **inventaire perdu**.
-- Tuer = **+1 kill**, **Vitesse III 1 min**, la **tête** de ta victime, une **prime d'une heure** sur toi.
-- Une **perle** a 10 s de cooldown, une **pomme de Notch** 2 min 30.
+- Une mort = **−10 points**, un **ban de 15 à 30 minutes** et ton inventaire au sol.
+- Une **Vie** te fait revenir tout de suite et divise la perte de points par deux.
+- Après chaque réapparition, tu es **protégé 10 minutes** : mourir ne te coûte rien.
+- En combat pendant **30 secondes** après chaque coup : plusieurs commandes sont bloquées, et te déconnecter laisse un **Shadow NPC** à ta place.
 
-## 💀 La mort
+***
 
-Quand tu meurs :
+## Quand tu meurs
 
-- un **éclair** frappe et un coup de tonnerre est entendu par tous ;
-- ton inventaire tombe au sol (ta Boussole traqueuse ne tombe pas) ;
-- tu es **expulsé** avec le message *« Vous êtes mort ! Vous devez attendre X heures avant de pouvoir revenir. »* ;
-- si tu essaies de te reconnecter trop tôt : *« Vous devez attendre X heures et Y minutes avant de pouvoir vous reconnecter. »*.
+- Tu perds **10 points** (20 pendant la Purge).
+- Ton inventaire et ton expérience tombent au sol. Seule ta boussole reste.
+- Si un joueur t'a tué, ta **tête** tombe aussi et un éclair frappe : il s'entend à 100 blocs.
+- Ton alliance perd **1 power**.
+- Tu es expulsé jusqu'à la fin de ton ban.
 
-Le bannissement dure **12 heures** par défaut.
+| Grade | Durée du ban |
+| --- | --- |
+| Guerrier | 30 min |
+| VIP | 25 min |
+| SuperVIP | 20 min |
+| Héros | 15 min |
 
-{% hint style="success" %}
-**Protection de réapparition** : si tu meurs **moins de 10 minutes** après ton apparition, tu n'es **pas banni**, ta mort n'est **pas comptée** et le kill n'est **pas compté** pour le tueur. Tu réapparais avec un nouveau kit. Le tueur voit : *« Ce joueur est réapparu il y a moins de 10 minutes, ce kill ne sera pas comptabilisé. »*
+Un grade acheté pendant la Cup s'applique tout de suite.
+
+## Les Vies
+
+Les Vies s'achètent sur [mineria.fr](https://mineria.fr).
+
+- Reconnecte-toi pendant ton ban : une Vie est utilisée et tu reviens tout de suite.
+- Tu récupères **la moitié des points** perdus pour cette mort.
+- **5 Vies par jour** au maximum.
+- S'il reste moins d'une minute de ban, aucune Vie n'est utilisée.
+
+L'écran de ban affiche le temps restant, les points perdus et tes Vies disponibles.
+
+## Reset Stats
+
+Le Reset Stats s'achète aussi sur mineria.fr et s'utilise avec `/resetstats`.
+
+- Tes kills et tes morts affichés reviennent à zéro.
+- Un score **négatif** remonte à 0. Un score **positif** ne change pas.
+
+## La réapparition
+
+Tu réapparais à un endroit au hasard du monde normal : jamais dans un territoire, jamais à moins de 150 blocs d'un joueur, jamais près d'un événement en cours. Tu reçois une **boussole** et **5 steaks**.
+
+Pour rentrer à ta base, utilise le [home d'alliance](alliances.md).
+
+### La protection de 10 minutes
+
+Pendant 10 minutes, si tu meurs :
+
+- tu ne perds aucun point et tu n'es pas banni ;
+- ton tueur ne gagne rien ;
+- ton alliance ne perd pas de power.
+
+{% hint style="warning" %}
+On peut quand même t'attaquer et te tuer : tu perds alors ton inventaire. Et la protection ne repart pas à zéro après une mort protégée.
 {% endhint %}
 
-## 🗡️ Le kill
+La protection s'arrête dès que tu **frappes un joueur**, **mines la météorite**, **portes le drapeau**, **ouvres un coffre au trésor** ou **entres dans l'arène** du TeamFight.
 
-Quand tu tues un joueur :
+***
 
-- **+1 kill** ;
-- **Vitesse III pendant 1 minute** ;
-- il lâche sa **tête** (*« Tête de <nom> »*) ;
-- tu peux obtenir une **Émeraude magique** (**10 %** de chance, voir [La traque](traque.md)) ;
-- une **prime d'une heure** est ajoutée sur ta tête.
+## Le combat tag
 
-## 💰 Les primes
+Chaque coup donné ou reçu te met en combat pendant **30 secondes**. Pendant ce temps, tu ne peux pas :
 
-Chaque kill ajoute **1 heure** de prime sur ta tête (cumulable) : *« Une prime d'une heure a été ajoutée sur ta tête ! »*
+- utiliser un ticket du Nether ;
+- te téléporter avec `/f home` ou `/warp` ;
+- utiliser `/hub`, `/feed`, `/repair`, `/craft`, `/corbeille` ou une monture ;
+- créer un territoire ni inviter dans ton alliance.
 
-- Le temps ne diminue que si tu es **connecté** et qu'il y a **au moins 2 joueurs** en ligne.
-- Si tu **tues un joueur qui a une prime**, tu gagnes **1 kill bonus**, il subit **1 mort bonus** (soit 80 points d'écart au total), un message est envoyé à tout le monde et sa prime retombe à 0.
+La liste complète est dans [Commandes](commandes.md).
 
-La commande `/prime` affiche les **20 joueurs recherchés** avec leur temps restant en minutes. S'il n'y en a aucun : *« Aucun joueur recherché actuellement. »*
+## Déconnexion et Shadow NPC
 
-## ⏱️ Cooldowns
+Si tu te déconnectes en combat, ou avec un ennemi à portée de [boussole](traque.md), un **Shadow NPC** reste à ta place pendant **30 secondes**.
 
-| Objet | Délai |
-|---|---|
-| Perle de l'Ender | 10 secondes |
-| Pomme d'or enchantée (Notch) | 2 min 30 |
+- S'il meurt, c'est une vraie mort : points, ban, inventaire au sol.
+- Son tueur gagne le kill comme contre un joueur.
+- Si tu te reconnectes avant, tu reprends ta place, toujours en combat.
 
-Messages : *« Tu dois attendre encore X avant de relancer une perle. »* et *« …avant de manger une pomme de Notch. »*. La pomme d'or normale n'a pas de cooldown.
+## Perles, pommes et potions
 
-## 🧪 Potions et enchantements
+| Objet | Règle |
+| --- | --- |
+| Perle de l'Ender | Autorisée partout, 16 secondes entre deux |
+| Pomme de Notch | 2 min 30 entre deux |
+| Pomme dorée | Aucun délai |
+| Cervoise | 5 minutes entre deux |
+| `/feed` | 5 minutes entre deux |
 
-- Les potions de **Force II**, de **Dégâts instantanés II** et de **Poison II** ne peuvent pas être préparées.
-- **Recul** et **Frappe** sont limités au **niveau I**.
+Potions désactivées : **Force II**, **Poison** et **Dégâts instantanés**. Elles ne se brassent pas, et une potion trouvée n'a aucun effet. Tout le reste est autorisé.
 
-## 🛡️ Matériaux
+La potion d'invisibilité cache aussi ton pseudo.
 
-| Matériau | Dégâts de l'épée | Durabilité de l'épée | Points de l'armure complète |
-|---|---|---|---|
-| Diamant | 7 | 1561 | 18 |
-| Saphir | 8 | 3000 | 20 |
-| Émeraude | 9 | 2800 | 22 |
-| Aria | 10 | 4100 | 23 |
+Les enchantements sont plafonnés : voir [Carte, Nether et équipement](monde.md).
 
-Le **saphir** et l'**émeraude** se trouvent en minant. L'équipement **Aria** se trouve dans les [coffres à loot](loot.md).
+## Après un kill
 
-## 🏆 Points et classement
+Si le kill rapporte des points, tu gagnes **Vitesse III pendant 1 minute** et tu peux faire tomber une [émeraude magique](traque.md). Tu reçois aussi une [prime](traque.md) sur la tête.
 
-Ton score se calcule ainsi :
-
-| Action | Points |
-|---|---|
-| Kill | +40 |
-| Mort | −40 |
-| 20 minutes de connexion continue | +3 |
-
-Le **Top 10** est actualisé chaque minute. Dans le chat, un préfixe `[score]` s'affiche devant ton nom, avec tes statistiques en infobulle ; les **3 premiers** reçoivent une médaille. Le scoreboard affiche le **meilleur joueur** et son score.
+***
 
 ## ⌨️ Commandes
 
-| Commande | Effet | Qui peut l'utiliser |
-|---|---|---|
-| `/prime` (aussi `/wanted`, `/bounty`) | Liste les 20 joueurs recherchés | Tous |
-| `/classement` (aussi `/ranking`, `/leaderboard`) | Affiche le TOP 10 HARDCORE (survol : kills, morts, ratio, temps de jeu) | Tous |
-| `/stats [joueur]` (aussi `/statistiques`) | Kills, morts, ratio, temps de jeu et points totaux | Tous |
-| `/playtime` | Temps total, session en cours et minutes avant les +3 points | Tous |
+| Commande | Effet | Accès |
+| --- | --- | --- |
+| `/resetstats` | Utilise un Reset Stats de ta réserve | Joueur qui en possède un |
+| `/stats` | Affiche ta protection restante et ta prime | Tous |

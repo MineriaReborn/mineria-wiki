@@ -17,7 +17,7 @@
 | ⚔️ [PvP-Factions](pvp-faction/index.md) | Le mode principal : fonde ta faction, protège ton territoire, enrichis-toi et pille tes ennemis. |
 | ⛏️ [Minage](minage/index.md) | Mine sans limite d'espace : tout part dans ta réserve, à récupérer sur Faction. |
 | 🥊 [PvP-Box](pvpbox/index.md) | Du combat rapide : tu sors du spawn, tu reçois ton kit, tu te bats. |
-| 💀 [Hardcore](hardcore/index.md) | Une mort te bannit quelques heures : survis, traque et grimpe au classement. |
+| 💀 [Hardcore](hardcore/index.md) | La Mineria Cup : trois jours en alliance, un ban de quelques minutes à chaque mort, un classement en direct. |
 
 ***
 

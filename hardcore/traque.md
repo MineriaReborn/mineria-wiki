@@ -1,51 +1,92 @@
-# 🧭 La traque
+# 🧭 Boussole et primes
 
-> La Boussole traqueuse te montre le joueur le plus proche. Elle ne marche pas tout le temps, et tu peux t'y soustraire avec l'Émeraude magique.
+> La boussole te mène à l'ennemi le plus proche. L'émeraude magique t'en cache. La prime fait de toi une cible.
 
 ## ⚡ En bref
 
-- Tu reçois une **Boussole traqueuse** à chaque apparition.
-- Elle est **activée 8 minutes**, puis **désactivée 12 minutes** (cycle de 20 minutes).
-- Dans le **Nether**, elle fonctionne **en permanence**.
-- Portée : **500 blocs**.
-- L'**Émeraude magique** te rend invisible à la boussole pour la traque en cours.
+- La boussole est **active 8 minutes toutes les 20 minutes**.
+- Tant qu'elle est active, l'**Enderchest** et l'**entrée au Nether** sont bloqués.
+- L'**émeraude magique** te rend introuvable pendant 8 minutes.
+- Après un kill, tu portes une **prime d'une heure** : celui qui te tue gagne 10 points de plus.
 
-## 🧭 La Boussole traqueuse
+***
 
-Fais un **clic droit** avec la boussole :
+## La boussole
 
-- *« Le joueur le plus proche est X. »* : ta boussole pointe sa position ;
-- *« Aucune cible détectée. »* : personne dans un rayon de 500 blocs, dans le même monde.
+Tu en reçois une à chaque réapparition, et elle ne tombe pas à ta mort. Si tu la perds, elle se fabrique :
 
-Quand la boussole est désactivée : *« La boussole traqueuse est désactivée. »*
+| | | |
+| --- | --- | --- |
+| | Lingot de fer | |
+| Lingot de fer | Redstone | Lingot de fer |
+| | Lingot de fer | |
 
-Des annonces préviennent tout le monde : *« La boussole est désormais activée pendant 8 minutes. »* puis *« La boussole est désormais désactivée pour 12 minutes. »*
+Fais un clic droit avec la boussole : elle pointe l'**ennemi le plus proche** et t'indique son pseudo et sa distance approximative. Elle ne pointe jamais un coéquipier.
 
-Le **scoreboard** affiche une boussole visuelle avec le temps restant (*« Fin du suivi »* / *« Reprise du suivi »*, et *« Suivi permanent »* au Nether).
+### Les phases
+
+Le début et la fin de chaque phase sont annoncés dans le chat et à l'écran.
+
+| Phase | Durée | Effet |
+| --- | --- | --- |
+| Active | 8 min | La boussole fonctionne. Enderchest et entrée au Nether bloqués. |
+| Inactive | 12 min | La boussole ne pointe rien. |
+
+### La portée
+
+| Joueurs connectés | Portée |
+| --- | --- |
+| 5 ou moins | 1 000 blocs |
+| 6 à 25 | 800 blocs |
+| Plus de 25 | 500 blocs |
+| Dans le Nether | 200 blocs, boussole toujours active |
+
+### Le délai entre deux utilisations
+
+| Grade | Délai |
+| --- | --- |
+| Guerrier | 20 secondes |
+| VIP, SuperVIP, Héros | 10 secondes |
 
 {% hint style="info" %}
-Après chaque utilisation, un **cooldown de 20 secondes** s'applique : *« Vous devez attendre X seconde(s) avant de pouvoir utiliser la boussole traqueuse. »*
+La boussole ne fonctionne pas dans l'arène du TeamFight. Les Shadow NPC, eux, sont toujours visibles.
 {% endhint %}
 
-### Recette
+## L'émeraude magique
 
-Si tu l'as perdue, elle se fabrique : 4 lingots de fer en croix autour d'1 redstone.
+Fais un clic droit avec l'émeraude : tu es **introuvable à la boussole pendant 8 minutes**. Tu es le seul prévenu.
 
-## 💚 Émeraude magique
+- Il faut attendre **30 minutes** entre deux émeraudes.
+- L'effet te suit dans le Nether.
+- Elle ne cache ni le drapeau, ni ta prime, ni l'annonce de ton entrée au Nether.
+- Le porteur du drapeau ne peut pas s'en servir.
 
-Objet à **usage unique** : elle te rend **invisible à la boussole** pendant la traque en cours.
+### Où la trouver
 
-- Utilisable **uniquement quand la boussole est activée**.
-- **Une seule** par traque : *« Tu as déjà utilisé une Émeraude magique pour cette traque ! »*
-- Annonce à tous : *« X a utilisé une Émeraude magique : il sera INVISIBLE à la boussole pendant cette traque ! »*
-- L'effet est réinitialisé au début de chaque nouvelle traque.
+Dans chaque [coffre au trésor](evenements.md), et sur un kill qui rapporte des points. Elle tombe alors au sol avec le butin de la victime.
 
-### Comment l'obtenir
+| Grade du tueur | Chance par kill |
+| --- | --- |
+| Guerrier | 10 % |
+| VIP | 20 % |
+| SuperVIP | 30 % |
+| Héros | 40 % |
 
-- Un **kill** : **10 %** de chance.
-- Les [coffres à loot](loot.md) en contiennent toujours une.
+## Les primes
 
-## 🔗 Voir aussi
+Chaque kill qui rapporte des points te met une **prime d'une heure** sur la tête. Tout le serveur est prévenu. Les primes se cumulent : deux kills, deux heures.
 
-- [Combat, mort et primes](combat.md)
-- [Retour au mode Hardcore](index.md)
+- Le joueur qui te tue gagne **10 points de plus** (20 pendant la Purge). Toi, tu ne perds rien de plus qu'une mort normale.
+- Tant que tu as une prime, **tu ne peux entrer dans aucun territoire**, même le tien.
+- Le temps ne s'écoule que si tu es connecté, actif, hors du spawn et que des ennemis sont en ligne.
+- La prime disparaît quand un ennemi te tue.
+
+`/wanted` liste les joueurs recherchés et le temps qu'il leur reste.
+
+***
+
+## ⌨️ Commandes
+
+| Commande | Effet | Accès |
+| --- | --- | --- |
+| `/wanted` (aussi `/prime`, `/bounty`) | Liste les 20 joueurs recherchés | Tous |

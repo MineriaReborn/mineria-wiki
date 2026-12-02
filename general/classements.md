@@ -16,7 +16,7 @@
 | **Hub** | Le « Classement Jump » : les 10 meilleurs temps du parcours | [Serveurs et hub](serveurs.md) |
 | **PvP-Factions** | Six classements : Seigneur & Roi, Factions, Chasseurs, Mineurs, Marchands et Richesse. Un hologramme au spawn affiche aussi leur TOP 10 | [Classements PvP-Factions](../pvp-faction/classements.md) |
 | **PvP-Box** | Le Top 10 par points | [PvP-Box](../pvpbox/index.md) |
-| **Hardcore** | Le Top 10 par score (au survol : kills, morts, ratio, temps de jeu) | [Combat, mort et primes](../hardcore/combat.md) |
+| **Hardcore** | Le classement des alliances de la Mineria Cup, et celui des joueurs avec `/classement joueurs` | [Points et classement](../hardcore/points.md) |
 
 ## ⌨️ Commandes
 
