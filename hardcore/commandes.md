@@ -15,10 +15,12 @@
 | Commande | Effet | Accès |
 | --- | --- | --- |
 | `/f` | Commandes d'alliance et de territoire, détaillées dans [Alliances et territoires](alliances.md) | Tous |
-| `/classement` | Classement des alliances | Tous |
-| `/classement joueurs` | Classement individuel | Tous |
-| `/classement alliance <nom>` | Détail d'une alliance | Tous |
-| `/stats [joueur]` | Points, rang, sources de points, prime et protection | Tous |
+| `/f blason` | Ouvre l'atelier du blason de ton alliance | Chef |
+| `/classement` | Ouvre le classement des alliances | Tous |
+| `/classement alliances [page]` | Classement des alliances, à la page voulue | Tous |
+| `/classement joueurs [page]` | Classement des joueurs | Tous |
+| `/classement alliance <nom>` | Fiche d'une alliance | Tous |
+| `/stats [joueur]` | Ouvre tes stats ou celles d'un joueur : points, rang, sources de points, prime et protection | Tous |
 | `/survie` | Temps avant ton prochain point de survie | Tous |
 | `/playtime` | Ton temps de jeu | Tous |
 | `/wanted` | Joueurs qui ont une prime et temps restant | Tous |

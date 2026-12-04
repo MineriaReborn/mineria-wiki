@@ -114,4 +114,4 @@ Si le kill rapporte des points, tu gagnes **Vitesse III pendant 1 minute** et tu
 | Commande | Effet | Accès |
 | --- | --- | --- |
 | `/resetstats` | Utilise un Reset Stats de ta réserve | Joueur qui en possède un |
-| `/stats` | Affiche ta protection restante et ta prime | Tous |
+| `/stats` | Ouvre tes stats, avec ta protection restante et ta prime | Tous |

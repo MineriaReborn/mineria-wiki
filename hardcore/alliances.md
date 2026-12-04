@@ -32,8 +32,26 @@ S'il quitte l'alliance ou reste absent plus de 24 h, le membre le plus ancien de
 ## Quitter ou être exclu
 
 - `/f leave` demande une confirmation : le départ est définitif. Tu ne peux plus rejoindre ni créer d'alliance.
-- L'alliance garde les points que tu lui as apportés, en bien comme en mal.
+- L'alliance garde les points que tu as marqués chez elle, en bien comme en mal.
 - Le coefficient de taille ne remonte pas après un départ ou une exclusion.
+
+## Le blason
+
+Le blason est l'emblème de ton alliance, en pixel art. Seul le **chef** peut le changer, avec `/f blason`, **une fois toutes les 24 h**.
+
+L'atelier propose trois onglets : **Dessiner**, **Importer** une image et **Modèles**. Il fonctionne comme celui du [blason de faction](../pvp-faction/blason.md).
+
+Tout le monde voit ton blason :
+
+| Endroit | Ce qui s'affiche |
+| --- | --- |
+| Nametag | À côté du nom de l'alliance, au-dessus des joueurs |
+| Panneau **Hardcore** | Dans l'en-tête, le blason de ton alliance |
+| Menu **Échap** | Sur la carte de ton alliance |
+| Classement en jeu | Sur chaque alliance, sa fiche et les stats de ses membres |
+| [mineria.fr/cup](https://mineria.fr/cup) | Dans le classement du site |
+
+Sans blason, le classement affiche les initiales de l'alliance. Un joueur seul n'a pas de blason. Le staff peut retirer ou verrouiller un blason.
 
 ## Entre membres
 
@@ -108,6 +126,7 @@ Dimanche à **22 h**, plus aucun territoire n'est protégé, quel que soit le po
 | `/f home` | Te téléporte au home | Membre |
 | `/f claim` | Revendique le chunk où tu es | Chef, ou joueur seul |
 | `/f unclaim` | Retire le chunk où tu es, après confirmation | Chef, ou joueur seul |
+| `/f blason` | Ouvre l'atelier du blason | Chef |
 | `/f map` | Affiche ou masque la carte des territoires | Tous |
 | `/f info [alliance]` | Membres, power, territoires et points | Tous |
 | `/f list` | Liste les alliances | Tous |

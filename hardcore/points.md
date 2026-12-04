@@ -6,8 +6,8 @@
 
 - Kill : **+10**. Mort : **−10**, quelle que soit la cause.
 - Pendant la **Purge** (19 h à 22 h), kills, morts et primes comptent **double**.
-- Le score d'une alliance est la somme des points de ses membres, multipliée par un **coefficient de taille**.
-- Classement en direct : `/classement` et [mineria.fr/cup](https://mineria.fr/cup).
+- Le score d'une alliance est la somme des points que ses membres ont marqués chez elle, multipliée par un **coefficient de taille**.
+- Classement en direct : `/classement` ouvre l'écran du classement en jeu. Il est aussi sur [mineria.fr/cup](https://mineria.fr/cup).
 
 ***
 
@@ -21,7 +21,7 @@
 | Survie | +1 toutes les 20 minutes de jeu actif, 10 par jour au maximum |
 | [Capture du drapeau](evenements.md) | +2 par minute passée à porter le drapeau |
 | [Météorite](evenements.md) | +2 par minerai d'Aria extrait |
-| [TeamFight](evenements.md) | +1 toutes les 5 minutes de présence active, +100 au meilleur tueur |
+| [TeamFight](evenements.md) | +1 par tranche de 5 minutes où tu te bats dans l'arène, +100 au meilleur tueur |
 | Coffre au trésor | Aucun point, seulement du butin |
 
 Pendant la Purge et dans l'arène du TeamFight, un kill vaut 20, une mort −20 et une prime 20. La survie et les autres événements ne sont pas doublés.
@@ -48,13 +48,11 @@ Chaque membre au-delà de 5 retire 5 % au score de l'alliance.
 | 7 | 90 % |
 | 8 | 85 % |
 
-Le calcul s'affiche tel quel dans le classement :
-
-`Alpha · 8 membres · 2 081 x 85 % = 1 769`
+Le calcul s'affiche sur chaque ligne du classement : `2 081 × 85 %`, puis le score, ici 1 769.
 
 Le coefficient suit le **plus grand nombre de membres** que l'alliance a eu. Exclure quelqu'un à la fin ne le fait pas remonter.
 
-Un joueur qui quitte son alliance lui laisse les points qu'il a gagnés ou perdus chez elle.
+Un joueur qui quitte son alliance lui laisse les points qu'il a gagnés ou perdus chez elle. Les points marqués avant de la rejoindre ne comptent pas pour elle.
 
 ### En cas d'égalité
 
@@ -64,11 +62,35 @@ Un joueur qui quitte son alliance lui laisse les points qu'il a gagnés ou perdu
 
 ### Joueurs sans alliance
 
-Tu apparais dans le classement des joueurs, pas dans celui des alliances. Seul le classement des alliances donne droit au cash prize.
+Tu apparais dans le classement des joueurs, pas dans celui des alliances. Tu y entres dès ton premier point gagné ou perdu. Seul le classement des alliances donne droit au cash prize.
 
 ### Récompense
 
-Les trois premières alliances se partagent **500 €**, versés à leur chef. Le staff valide le classement final avant la remise. Une alliance qui s'arrange avec une autre pour s'échanger des kills peut être disqualifiée.
+Les trois premières alliances se partagent **500 €**, versés à leur chef. Le staff valide le classement final avant la remise. Une alliance qui s'arrange avec une autre pour s'échanger des kills peut être disqualifiée : elle sort alors du classement.
+
+***
+
+## Le classement en jeu
+
+`/classement` ouvre l'écran du classement. Tu le trouves aussi dans le menu **Échap** (touche **L**).
+
+- Deux onglets : **Alliances** et **Joueurs**. Le podium en tête, puis 8 lignes par page.
+- Ta ligne reste affichée en bas, même si tu es loin dans le classement.
+- La **recherche** trouve un joueur ou une alliance par son nom.
+- Clique sur une ligne pour voir son aperçu, puis ouvre la **fiche de l'alliance** ou les **stats complètes** du joueur.
+- Passe la souris sur un **?** pour lire la règle.
+
+La **fiche d'une alliance** montre son score et son calcul, ses points par source, ses kills, ses morts, son power et ses membres. Clique sur un membre pour voir ses stats.
+
+## Tes stats
+
+`/stats` ouvre tes stats, `/stats <joueur>` celles d'un autre joueur. Le menu **Échap** y mène aussi (touche **S**), et tu peux chercher un autre joueur depuis l'écran.
+
+Tu y vois tes points, ton rang, ta [prime](traque.md) et ta [protection](combat.md) en cours, tes points par source, tes kills, tes morts et ton alliance.
+
+Les kills affichés sont ceux qui ont rapporté des points. Les morts sous protection ne sont pas comptées.
+
+L'écran se met à jour tout seul. Quand la Cup est terminée, le classement est figé.
 
 ***
 
@@ -76,8 +98,9 @@ Les trois premières alliances se partagent **500 €**, versés à leur chef. L
 
 | Commande | Effet | Accès |
 | --- | --- | --- |
-| `/classement` | Classement des alliances, avec le calcul de chaque score | Tous |
-| `/classement joueurs` | Classement individuel, avec les points par source | Tous |
-| `/classement alliance <nom>` | Détail d'une alliance et points de ses membres | Tous |
-| `/stats [joueur]` | Points, rang, sources de points, prime et protection | Tous |
+| `/classement` | Ouvre le classement des alliances | Tous |
+| `/classement alliances [page]` | Classement des alliances, à la page voulue | Tous |
+| `/classement joueurs [page]` | Classement des joueurs, avec les points par source | Tous |
+| `/classement alliance <nom>` | Fiche d'une alliance : score, sources de points et membres | Tous |
+| `/stats [joueur]` | Ouvre tes stats ou celles d'un joueur : points, rang, sources de points, prime et protection | Tous |
 | `/survie` | Temps avant ton prochain point de survie | Tous |

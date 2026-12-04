@@ -35,7 +35,7 @@ Rien d'autre ne change : les territoires et le spawn restent protégés, la surv
 Durée : **40 minutes**.
 
 - Le drapeau est donné au hasard à un joueur actif, hors zone protégée et connecté depuis au moins 10 minutes.
-- Le porteur gagne **2 points par minute**, sauf dans la zone du spawn.
+- Le porteur gagne **2 points par minute**, sauf s'il est AFK, dans la zone du spawn ou dans un territoire protégé.
 - Sa position est publique et une bannière flotte au-dessus de sa tête.
 - Tue-le pour prendre le drapeau.
 - S'il meurt seul, le drapeau va au dernier joueur qui l'a frappé dans les 20 secondes, sinon à l'ennemi le plus proche.
@@ -66,7 +66,7 @@ Chaque soir de **21 h 15 à 21 h 45**, dans une arène.
 - `/warp` t'y envoie après 5 secondes sans bouger. Impossible en combat.
 - Mêlée générale, sans limite par alliance.
 - Kills, morts et primes comptent **double**, comme pendant la Purge.
-- **+1 point** toutes les 5 minutes de présence active.
+- **+1 point** par tranche de 5 minutes où tu as donné ou reçu un coup dans l'arène.
 - **+100 points** au meilleur tueur, s'il a fait au moins 3 kills sur 3 victimes différentes. En cas d'égalité, les 100 points sont partagés.
 - Mourir dans l'arène te fait perdre ton équipement et tes points, mais **ne te bannit pas** : tu peux revenir avec `/warp`.
 - Dans l'arène : pas de construction, pas de boussole, pas d'Enderchest. Les perles sont autorisées.

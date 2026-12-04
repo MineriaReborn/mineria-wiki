@@ -9,7 +9,7 @@
 - Un kill rapporte **10 points**, une mort en coûte **10**.
 - Mourir te **bannit 15 à 30 minutes** selon ton grade.
 - L'alliance qui a le plus de points gagne. Les trois premières se partagent **500 €**.
-- Le classement est en direct : `/classement` en jeu et [mineria.fr/cup](https://mineria.fr/cup).
+- Le classement est en direct : `/classement` ouvre l'écran en jeu, et il est aussi sur [mineria.fr/cup](https://mineria.fr/cup).
 
 ***
 
@@ -45,7 +45,7 @@ Les horaires précis sont dans [Événements](evenements.md).
 | Page | Ce que tu y trouves |
 | --- | --- |
 | [Points et classement](points.md) | Le barème, la Purge, le coefficient de taille, le départage |
-| [Alliances et territoires](alliances.md) | Créer, inviter, claim, power et raids |
+| [Alliances et territoires](alliances.md) | Créer, inviter, blason, claim, power et raids |
 | [Mort et combat](combat.md) | Ban, Vies, protection, combat tag, perles, potions |
 | [Boussole et primes](traque.md) | Boussole, émeraude magique, primes |
 | [Événements](evenements.md) | Programme, Purge, drapeau, météorite, TeamFight, coffres |
