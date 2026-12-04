@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | `/f` | Commandes d'alliance et de territoire, détaillées dans [Alliances et territoires](alliances.md) | Tous |
 | `/f blason` | Ouvre l'atelier du blason de ton alliance | Chef |
+| `/f info [alliance]` | Ouvre la fiche de ton alliance, ou de celle indiquée | Tous |
 | `/classement` | Ouvre le classement des alliances | Tous |
 | `/classement alliances [page]` | Classement des alliances, à la page voulue | Tous |
 | `/classement joueurs [page]` | Classement des joueurs | Tous |

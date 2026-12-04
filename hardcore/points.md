@@ -85,7 +85,23 @@ Les trois premières alliances se partagent **500 €**, versés à leur chef. L
 - Clique sur une ligne pour voir son aperçu, puis ouvre la **fiche de l'alliance** ou les **stats complètes** du joueur.
 - Passe la souris sur un **?** pour lire la règle.
 
-La **fiche d'une alliance** montre son score et son calcul, ses points par source, ses kills, ses morts, son power et ses membres. Clique sur un membre pour voir ses stats.
+Devant chaque pseudo, le classement, la fiche et les stats affichent le [grade](../general/grades.md) du joueur.
+
+## La fiche d'une alliance
+
+`/f info` ouvre la fiche de ton alliance, `/f info <alliance>` celle d'une autre. Tu y vois son rang, son score et son calcul, ses points par source, et cinq chiffres :
+
+| Chiffre | Ce qu'il montre |
+| --- | --- |
+| Membres | L'effectif, le maximum atteint et le nombre de membres en ligne |
+| Kills | Les kills de l'alliance |
+| Morts | Les morts de l'alliance |
+| Power | Le power sur son maximum. La mention **Raidable** apparaît à 0 |
+| Territoires | Les chunks posés sur la limite |
+
+La liste des membres indique qui est en ligne, le chef et les points que chacun a marqués pour l'alliance. Clique sur un membre pour voir ses stats.
+
+Une alliance qui n'est pas classée porte la mention **Hors classement**. La fiche d'un joueur seul n'est visible que par lui.
 
 ## Tes stats
 
@@ -107,5 +123,6 @@ L'écran se met à jour tout seul. Quand la Cup est terminée, le classement est
 | `/classement alliances [page]` | Classement des alliances, à la page voulue | Tous |
 | `/classement joueurs [page]` | Classement des joueurs, avec les points par source | Tous |
 | `/classement alliance <nom>` | Fiche d'une alliance : score, sources de points et membres | Tous |
+| `/f info [alliance]` | Fiche de ton alliance, ou de celle indiquée | Tous |
 | `/stats [joueur]` | Ouvre tes stats ou celles d'un joueur : points, rang, sources de points, prime et protection | Tous |
 | `/survie` | Temps avant ton prochain point de survie | Tous |

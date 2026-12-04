@@ -35,10 +35,10 @@ Les horaires précis sont dans [Événements](evenements.md).
 
 ## Ce que tu vois à l'écran
 
-- Le panneau **Hardcore** : en haut, l'état de la [boussole](traque.md) (phase et temps restant, cible pointée et distance approximative) ; puis tes points, tes kills, tes morts, le power et les territoires de ton alliance, et les meilleures alliances. Pendant un événement, son suivi s'y ajoute.
+- Le panneau **Hardcore** : en haut, l'état de la [boussole](traque.md) (phase et temps restant, cible pointée et distance approximative) ; puis tes points, tes kills, tes morts, le power et les territoires de ton alliance, et les meilleures alliances avec leur [blason](alliances.md). Pendant un événement, son suivi s'y ajoute.
 - Devant chaque pseudo dans le chat : ses points. Passe la souris dessus pour voir ses kills, ses morts et son alliance.
 - La touche Tab : tous les joueurs connectés, avec leur alliance.
-- Le menu **Échap** : tes points, ton rang, ton alliance et des raccourcis. Chacun a sa touche : **P** programme, **L** classement, **S** tes stats, **B** primes, **V** survie, **M** météorite, **T** TeamFight, **C** carte, **R** wiki, **F** home d'alliance, **A** ton alliance.
+- Le menu **Échap** : tes points, ton rang, ton alliance et des raccourcis. Chacun a sa touche : **P** programme, **L** classement, **S** tes stats, **B** primes, **V** survie, **M** météorite, **T** TeamFight, **C** carte, **R** wiki (guides et recettes de craft), **F** home d'alliance, **A** la fiche de ton alliance.
 
 ## Les pages
 

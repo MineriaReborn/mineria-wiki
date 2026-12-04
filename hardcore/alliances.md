@@ -43,14 +43,15 @@ S'il quitte l'alliance ou reste absent plus de 24 h, le membre le plus ancien de
 
 Le blason est l'emblème de ton alliance, en pixel art. Seul le **chef** peut le changer, avec `/f blason`, **une fois toutes les 24 h**.
 
-L'atelier propose trois onglets : **Dessiner**, **Importer** une image et **Modèles**. Il fonctionne comme celui du [blason de faction](../pvp-faction/blason.md).
+L'atelier propose trois onglets : **Dessiner**, **Importer** une image et **Modèles**.
 
 Tout le monde voit ton blason :
 
 | Endroit | Ce qui s'affiche |
 | --- | --- |
 | Nametag | À côté du nom de l'alliance, au-dessus des joueurs |
-| Panneau **Hardcore** | Dans l'en-tête, le blason de ton alliance |
+| Panneau **Hardcore** | Dans l'en-tête, le blason de ton alliance. Dans le top des alliances, celui de chaque alliance |
+| Hologramme du classement, au spawn | Devant chaque alliance |
 | Menu **Échap** | Sur la carte de ton alliance |
 | Classement en jeu | Sur chaque alliance, sa fiche et les stats de ses membres |
 | [mineria.fr/cup](https://mineria.fr/cup) | Dans le classement du site |
@@ -132,5 +133,5 @@ Dimanche à **22 h**, plus aucun territoire n'est protégé, quel que soit le po
 | `/f unclaim` | Retire le chunk où tu es, après confirmation | Chef, ou joueur seul |
 | `/f blason` | Ouvre l'atelier du blason | Chef |
 | `/f map` | Affiche ou masque la carte des territoires | Tous |
-| `/f info [alliance]` | Membres, power, territoires et points | Tous |
+| `/f info [alliance]` | Ouvre la [fiche](points.md) de ton alliance, ou celle de l'alliance ou du joueur connecté indiqué | Tous |
 | `/f list` | Liste les alliances | Tous |
