@@ -4,7 +4,7 @@
 
 ## ⚡ En bref
 
-- **Une seule alliance par joueur** pendant toute la Cup. Si tu la quittes, tu finis seul.
+- **Choisis bien ton alliance** : si tu la quittes, tu finis la Cup seul. Seul un joueur exclu par son chef peut en retrouver une.
 - Une alliance possède **2 chunks** collés. Un joueur seul en possède **1**.
 - Chaque mort retire **1 power**. À **0**, le territoire n'est plus protégé.
 - Dimanche à 22 h, **toutes les protections tombent**.
@@ -19,6 +19,7 @@
 | Nom | 3 à 16 lettres sans accent ou chiffres, définitif |
 | Invitation | Envoyée par le chef, valable 2 minutes |
 | Invitation refusée | En combat, ou pendant une capture du drapeau, une météorite ou un TeamFight |
+| Territoire solo | Retiré quand tu crées ou rejoins une alliance, après confirmation |
 | Dissolution | Impossible |
 
 Avant d'inviter du monde, regarde le [coefficient de taille](points.md) : à partir du 6e membre, le score de l'alliance est réduit.
@@ -32,6 +33,9 @@ S'il quitte l'alliance ou reste absent plus de 24 h, le membre le plus ancien de
 ## Quitter ou être exclu
 
 - `/f leave` demande une confirmation : le départ est définitif. Tu ne peux plus rejoindre ni créer d'alliance.
+- Un joueur exclu avec `/f kick` reste libre : il peut rejoindre une autre alliance ou créer la sienne.
+- Quitter ou exclure est impossible en combat (le tien ou celui du joueur exclu), et pendant une capture du drapeau, une météorite ou un TeamFight.
+- Tuer un ancien coéquipier ne rapporte rien à l'alliance qu'il a quittée, même s'il en a rejoint une autre.
 - L'alliance garde les points que tu as marqués chez elle, en bien comme en mal.
 - Le coefficient de taille ne remonte pas après un départ ou une exclusion.
 
@@ -116,9 +120,9 @@ Dimanche à **22 h**, plus aucun territoire n'est protégé, quel que soit le po
 
 | Commande | Effet | Accès |
 | --- | --- | --- |
-| `/f create <nom>` | Crée ton alliance | Joueur sans alliance |
+| `/f create <nom>` | Crée ton alliance. Demande une confirmation si tu as un territoire solo | Joueur sans alliance |
 | `/f invite <joueur>` | Invite un joueur | Chef |
-| `/f join <alliance>` | Accepte une invitation | Joueur invité |
+| `/f join <alliance>` | Accepte une invitation. Demande une confirmation si tu as un territoire solo | Joueur invité |
 | `/f leave` | Quitte l'alliance, après confirmation | Membre |
 | `/f kick <joueur>` | Exclut un membre | Chef |
 | `/f leader <joueur>` | Donne le rôle de chef | Chef |

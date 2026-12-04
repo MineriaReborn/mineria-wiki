@@ -28,11 +28,16 @@ Pendant la Purge et dans l'arène du TeamFight, un kill vaut 20, une mort −20 
 
 Les points de survie ne tombent pas si tu es AFK ou dans la zone du spawn. `/survie` affiche le temps avant ton prochain point.
 
+{% hint style="info" %}
+Être actif, c'est jouer pour de bon : te déplacer en regardant autour de toi, miner, construire, te battre. Écrire dans le chat, taper des commandes ou te laisser porter par une monture ou un wagonnet ne suffit pas.
+{% endhint %}
+
 ## Les règles à connaître
 
 - **Kill volé par la lave** : si un ennemi t'a frappé dans les 20 dernières secondes, c'est lui qui obtient le kill, même si tu meurs d'une chute ou dans la lave.
 - **Victime en négatif** : tuer un joueur dont le score est sous zéro ne rapporte rien.
 - **Ancien coéquipier** : tuer un joueur qui a fait partie de ton alliance ne rapporte rien.
+- **Multi-compte** : tuer un compte qui joue depuis ta machine ne rapporte rien, et enchaîner les comptes d'une même personne non plus.
 - **Plancher** : personne ne descend sous −100 points.
 - **Protection** : pendant les 10 minutes qui suivent une réapparition, une mort ne compte ni pour toi ni pour ton tueur. Détails dans [Mort et combat](combat.md).
 - **Vie** : si tu reviens avec une Vie, tu ne perds que la moitié des points de cette mort.

@@ -78,8 +78,8 @@ Chaque kill qui rapporte des points te met une **prime d'une heure** sur la têt
 
 - Le joueur qui te tue gagne **10 points de plus** (20 pendant la Purge). Toi, tu ne perds rien de plus qu'une mort normale.
 - Tant que tu as une prime, **tu ne peux entrer dans aucun territoire**, même le tien.
-- Le temps ne s'écoule que si tu es connecté, actif, hors du spawn et que des ennemis sont en ligne.
-- La prime disparaît quand un ennemi te tue.
+- Le temps ne s'écoule que si tu es connecté, actif, hors du spawn et qu'**au moins 5 ennemis** sont en ligne.
+- La prime disparaît quand un ennemi te tue et que ta mort compte. Tu la gardes si tu meurs sous [protection de réapparition](combat.md), avec un score négatif, ou sans qu'un ennemi t'ait tué (chute, lave, monstre).
 
 `/wanted` liste les joueurs recherchés et le temps qu'il leur reste.
 

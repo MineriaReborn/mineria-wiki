@@ -50,6 +50,8 @@ Le Reset Stats s'achète aussi sur mineria.fr et s'utilise avec `/resetstats`.
 
 Tu réapparais à un endroit au hasard du monde normal : jamais dans un territoire, jamais à moins de 150 blocs d'un joueur, jamais près d'un événement en cours. Tu reçois une **boussole** et **5 steaks**.
 
+Le point choisi est toujours sûr : sol ferme, tête à l'air libre, loin de la lave, du feu et de l'eau profonde. Le temps de le trouver, tu restes sur place sans pouvoir bouger, attaquer ni prendre de dégâts.
+
 Pour rentrer à ta base, utilise le [home d'alliance](alliances.md).
 
 ### La protection de 10 minutes
